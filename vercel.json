@@ -1,0 +1,5 @@
+{
+  "crons": [
+    { "path": "/api/generate-picks", "schedule": "30 8 * * *", "timezone": "Europe/London" }
+  ]
+}
